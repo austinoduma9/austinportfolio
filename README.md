@@ -1,7 +1,7 @@
 # Austin Oduma: Portfolio
 
 A static portfolio site (HTML, CSS, JavaScript). No build step, no backend, no framework.
-Live site: **https://odumacorp.github.io/austinportfolio/**
+Live site: **https://austinoduma9.github.io/austinportfolio/**
 
 ```
 index.html
@@ -53,7 +53,7 @@ Use screenshots with sample data only. Do not show real tenant names, phone numb
 - **Colours:** the variables at the top of `css/styles.css`.
 - **Skill signal bars:** change `data-level` (2, 3 or 4) and the matching `aria-label` in `index.html`.
 - **Contact form via Formspree:** follow the comment above the `<form>` in `index.html`.
-- **Custom domain:** also update the `https://odumacorp.github.io/austinportfolio/` addresses in the `<head>` of `index.html`.
+- **Custom domain:** also update the `https://austinoduma9.github.io/austinportfolio/` addresses in the `<head>` of `index.html`.
 
 ## Checks
 
