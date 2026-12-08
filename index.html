@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Austin Oduma | Network Engineer &amp; Cybersecurity Analyst</title>
+  <meta name="description" content="Austin Oduma: Network Engineer, Cybersecurity Analyst, ICT Support Specialist and Founder of Oduma Corp. 4+ years of experience. Open to remote, on-site and relocation roles.">
+  <meta name="author" content="Austin Oduma">
+  <meta name="theme-color" content="#0A0F1F">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://odumacorp.github.io/austinportfolio/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Austin Oduma">
+  <meta property="og:title" content="Austin Oduma | Network Engineer &amp; Cybersecurity Analyst">
+  <meta property="og:description" content="4+ years securing and supporting networks. Open to remote, on-site and relocation opportunities.">
+  <meta property="og:url" content="https://odumacorp.github.io/austinportfolio/">
+  <meta property="og:image" content="https://odumacorp.github.io/austinportfolio/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Austin Oduma, Network Engineer and Cybersecurity Analyst">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Austin Oduma | Network Engineer &amp; Cybersecurity Analyst">
+  <meta name="twitter:description" content="4+ years securing and supporting networks. Open to remote, on-site and relocation opportunities.">
+  <meta name="twitter:image" content="https://odumacorp.github.io/austinportfolio/assets/og-image.jpg">
+  <meta name="twitter:image:alt" content="Austin Oduma, Network Engineer and Cybersecurity Analyst">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Set theme and loader state before first paint (prevents flashing) -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        if (localStorage.getItem('ao-theme') === 'light') {
+          root.setAttribute('data-theme', 'light');
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#F4F7FC');
+        }
+        var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!localStorage.getItem('ao-visited') && !calm) root.classList.add('show-loader');
+        localStorage.setItem('ao-visited', '1');
+      } catch (e) { /* storage blocked: keep defaults */ }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap"></noscript>
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer onerror="document.documentElement.classList.remove('js','show-loader')"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Austin Oduma",
+    "url": "https://odumacorp.github.io/austinportfolio/",
+    "image": "https://odumacorp.github.io/austinportfolio/assets/profile.jpg",
+    "jobTitle": "Network Engineer",
+    "description": "Network Engineer, Cybersecurity Analyst, ICT Support Specialist and Founder of Oduma Corp.",
+    "email": "mailto:austinoduma9@gmail.com",
+    "telephone": "+254182759166",
+    "address": { "@type": "PostalAddress", "addressLocality": "Nairobi", "addressCountry": "KE" },
+    "worksFor": [
+      { "@type": "Organization", "name": "NetworX" },
+      { "@type": "Organization", "name": "Oduma Corp", "url": "https://www.odumacorp.com/" }
+    ],
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Jomo Kenyatta University of Agriculture and Technology" },
+    "knowsLanguage": ["English", "Swahili"],
+    "knowsAbout": ["Network engineering", "Cybersecurity", "IT support", "Endpoint security", "Active Directory"],
+    "sameAs": ["https://www.linkedin.com/in/austin-oduma", "https://github.com/austinoduma9"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3.5 6.5 12 13l8.5-6.5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6c.6-1 1.9-1.9 3.8-1.9 3.2 0 3.9 2.1 3.9 4.9V21h-4v-6.100c0-1.400-.2-2.600-1.800-2.600s-1.900 1.200-1.900 2.700v6h-4z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 4h18v16H3zM7 9l3 3-3 3M13 15h4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.500 4 8 8 0 1 0 20 14.500z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 20V4m0 0-7 7m7-7 7 7"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M9 3h6v5H9zM2 16h6v5H2zM16 16h6v5h-6zM12 8v4M5 16v-4h14v4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 3 4 6v6c0 4.5 3.2 7.7 8 9 4.8-1.3 8-4.5 8-9V6zM8.500 12l2.500 2.500 4.500-5"/></symbol>
+    <symbol id="i-support" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 14v-2a8 8 0 0 1 16 0v2M4 13h3v6H4zM17 13h3v6h-3zM18.500 19c0 1.500-2 2.500-5 2.500"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-data" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 20V4M4 20h16M8 16v-5M12 16V7M16 16v-3"/></symbol>
+    <symbol id="i-design" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="m4 20 4-1L20 7l-3-3L5 16zM14 7l3 3"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.500 2.700-6 6-6s6 2.500 6 6M16 5a3.500 3.500 0 0 1 0 7M18 15c2 .8 3 2.700 3 5"/></g></symbol>
+    <symbol id="i-badge" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.500 14-1.500 7 5-3 5 3-1.500-7"/></g></symbol>
+  </svg>
+
+  <!-- 1. Loader (first visit only) -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <svg viewBox="0 0 120 40" width="120" height="40">
+      <path class="loader-link" d="M12 20h96"/>
+      <circle class="loader-node" cx="12" cy="20" r="7"/>
+      <circle class="loader-node" cx="60" cy="20" r="7"/>
+      <circle class="loader-node" cx="108" cy="20" r="7"/>
+    </svg>
+    <p>Establishing secure connection…</p>
+  </div>
+
+  <div class="bg-texture" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- 2. Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <nav class="nav-inner" aria-label="Main">
+      <a class="logo" href="#home" aria-label="Austin Oduma, back to top">
+        <span class="logo-mark" aria-hidden="true">AO</span>
+        <span class="logo-text"><strong>Austin Oduma</strong><small><i class="led" aria-hidden="true"></i>Network &amp; security</small></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="nav-cv" href="assets/Austin_Oduma_CV.pdf" download="Austin_Oduma_CV.pdf" aria-label="Download CV"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span>CV</span></a>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to light theme">
+          <svg class="icon theme-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon theme-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 3. Hero -->
+    <section class="hero" id="home" aria-labelledby="heroName">
+      <canvas id="network" aria-hidden="true"></canvas>
+      <svg class="patch" id="patch" aria-hidden="true" focusable="false">
+        <path class="patch-jacket"/><path class="patch-signal"/><rect class="patch-plug" width="22" height="18" rx="3"/>
+      </svg>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 id="heroName"><span>Austin</span> <span class="outline">Oduma</span></h1>
+          <p class="hero-sub">I build, secure and support the networks that homes and businesses run on, remotely and on-site.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="assets/Austin_Oduma_CV.pdf" download="Austin_Oduma_CV.pdf"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download CV</a>
+            <a class="link-arrow" href="#projects">View Projects</a>
+            <a class="link-arrow" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <figure class="portrait" id="badge">
+          <div class="portrait-stage">
+            <span class="portrait-arch" aria-hidden="true"></span>
+            <img src="assets/profile-cutout.webp" alt="Portrait of Austin Oduma" width="760" height="950" fetchpriority="high">
+          </div>
+          <figcaption>
+            <span class="led" aria-hidden="true"></span>
+            <span><strong>Nairobi, Kenya</strong></span>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="container">
+        <div class="switch" id="switch">
+          <p class="switch-label mono" aria-hidden="true">AO-SW1<span><i class="led"></i>PWR</span></p>
+          <ul class="ports" aria-label="Roles">
+            <li><a class="port active" href="#experience">
+              <span class="jack" aria-hidden="true"><i></i></span>
+              <span class="port-text"><strong>Network Engineer</strong><small>NetworX, Kuwait City · 15+ network deployments</small></span>
+            </a></li>
+            <li><a class="port" href="#experience">
+              <span class="jack" aria-hidden="true"><i></i></span>
+              <span class="port-text"><strong>Cybersecurity Analyst</strong><small>Penetration testing, firewalls, endpoint security</small></span>
+            </a></li>
+            <li><a class="port" href="#experience">
+              <span class="jack" aria-hidden="true"><i></i></span>
+              <span class="port-text"><strong>IT Support Specialist</strong><small>Tier-2 and Tier-3 · 100+ escalated incidents</small></span>
+            </a></li>
+            <li><a class="port" href="#experience">
+              <span class="jack" aria-hidden="true"><i></i></span>
+              <span class="port-text"><strong>Founder, Oduma Corp</strong><small>Nairobi · 4+ projects and prototypes</small></span>
+            </a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Recruiter snapshot -->
+    <section class="section section-tight" id="snapshot" aria-labelledby="snapshotTitle">
+      <div class="container">
+        <article class="card snapshot reveal">
+          <p class="console-bar mono" aria-hidden="true"><span>recruiter@ao-sw1# show candidate</span><span class="up"><i class="led"></i>link up</span></p>
+          <div class="snapshot-art" aria-hidden="true">
+            <svg viewBox="0 0 160 180" class="art art-shield">
+              <path class="shield-body" d="M80 8 18 32v52c0 42 26 73 62 88 36-15 62-46 62-88V32z"/>
+              <path class="shield-scan" d="M32 90h96"/>
+              <path class="lock-shackle" d="M62 84V70a18 18 0 0 1 36 0v14"/>
+              <rect class="lock-body" x="52" y="84" width="56" height="44" rx="9"/>
+              <circle class="lock-hole" cx="80" cy="102" r="6"/>
+              <path class="lock-hole-line" d="M80 106v10"/>
+            </svg>
+          </div>
+          <div class="snapshot-body">
+            <h2 id="snapshotTitle">The 20-second summary</h2>
+            <dl class="facts">
+              <div><dt>Experience</dt><dd>4+ years</dd></div>
+              <div><dt>Location</dt><dd>Nairobi, Kenya</dd></div>
+              <div><dt>Availability</dt><dd>Available immediately</dd></div>
+              <div><dt>Engagement</dt><dd>Full-time, part-time and contract</dd></div>
+              <div><dt>Work mode</dt><dd>Remote or relocation</dd></div>
+              <div><dt>Languages</dt><dd>English (fluent), Swahili (fluent)</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Stats -->
+    <section class="section section-tight" aria-labelledby="statsTitle">
+      <div class="container">
+        <h2 class="sr-only" id="statsTitle">Impact in numbers</h2>
+        <div class="card stats reveal" id="impact">
+          <div class="impact-stage" aria-hidden="true">
+            <p class="impact-read"><strong id="impactNum">400+</strong><span id="impactLabel">users supported</span><small id="impactKey">1 figure = 1 user</small></p>
+            <canvas id="impactCanvas"></canvas>
+          </div>
+          <ul class="impact-tabs" aria-label="Impact in numbers">
+            <li><button type="button" data-value="4" data-suffix="+" data-icon="year" data-color="violet" data-key="1 block = 1 year" aria-pressed="false"><b>4+</b> <span>years of experience</span></button></li>
+            <li><button type="button" data-value="15" data-suffix="+" data-icon="wifi" data-color="cyan" data-key="1 signal = 1 deployment" aria-pressed="false"><b>15+</b> <span>network deployments</span></button></li>
+            <li><button type="button" data-value="400" data-suffix="+" data-icon="person" data-color="cyan" data-key="1 figure = 1 user" aria-pressed="true"><b>400+</b> <span>users supported</span></button></li>
+            <li><button type="button" data-value="100" data-suffix="+" data-icon="check" data-color="emerald" data-key="1 tick = 1 incident" aria-pressed="false"><b>100+</b> <span>escalated incidents resolved</span></button></li>
+            <li><button type="button" data-value="80" data-suffix="%" data-icon="shield" data-color="emerald" data-key="lit shields: 80 of every 100 attacks gone" aria-pressed="false"><b>80%</b> <span>fewer cyberattacks for clients</span></button></li>
+            <li><button type="button" data-value="97" data-suffix="%" data-icon="pulse" data-color="emerald" data-key="lit squares: time online, 97 of 100" aria-pressed="false"><b>97%</b> <span>network uptime</span></button></li>
+            <li><button type="button" data-value="60" data-suffix="+" data-icon="device" data-color="violet" data-key="1 router = 1 device" aria-pressed="false"><b>60+</b> <span>devices in my asset registry</span></button></li>
+            <li><button type="button" data-value="4" data-suffix="+" data-icon="cube" data-color="cyan" data-key="1 cube = 1 product" aria-pressed="false"><b>4+</b> <span>products built</span></button></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. About -->
+    <section class="section" id="about" aria-labelledby="aboutTitle">
+      <div class="container about-grid">
+        <div class="reveal from-left">
+          <h2 id="aboutTitle">Keeping networks fast, available and secure</h2>
+          <p class="lead">Network Engineer, Founder, IT Expert and Cybersecurity Associate with 4+ years of experience delivering advanced technical support, managing secure network infrastructure and improving system efficiency through automation and proactive security practices. Skilled in network administration, endpoint security, and software and hardware troubleshooting for businesses and residential homes, remotely and on-site.</p>
+          <ul class="tags">
+            <li>Network administration</li>
+            <li>Endpoint security</li>
+            <li>Troubleshooting</li>
+            <li>Automation</li>
+            <li>Remote &amp; on-site</li>
+          </ul>
+        </div>
+        <div class="reveal from-right">
+          <svg class="art art-topology" viewBox="0 0 420 340" role="img" aria-label="Illustration of a network topology: a router connected to a firewall, switches, a server, a laptop and a phone">
+            <g class="links">
+              <path d="M210 60v70M210 170 100 230M210 170v95M210 170l110 60M100 230l-50 70M100 230l55 75M320 230l-45 75M320 230l55 65"/>
+            </g>
+            <g class="packets">
+              <path d="M210 60v70"/><path d="M210 170 100 230"/><path d="M210 170l110 60"/><path d="M210 170v95"/>
+            </g>
+            <g class="node n-violet" transform="translate(210 40)"><circle r="28"/><path d="M-13 6c-7 0-7-11 1-11 1-12 19-12 21-2 11-1 12 13 2 13z"/><text x="38" y="4" text-anchor="start">Internet</text></g>
+            <g class="node n-cyan" transform="translate(210 150)"><circle r="34"/><path d="M-17 2h34v12h-34zM-9 2-14-14M9 2l5-16M-10 8h2M-2 8h2"/><text x="44" y="-8" text-anchor="start">Router</text></g>
+            <g class="node n-green" transform="translate(100 230)"><circle r="26"/><path d="M-14-7h28v14h-28zM-8 0h2M-1 0h2M6 0h2"/><text x="-34" y="4" text-anchor="end">Switch</text></g>
+            <g class="node n-green" transform="translate(320 230)"><circle r="26"/><path d="M0-14-12-9v8c0 8 5 13 12 15 7-2 12-7 12-15v-8z"/><text x="34" y="4" text-anchor="start">Firewall</text></g>
+            <g class="node n-cyan" transform="translate(210 285)"><circle r="23"/><path d="M-10-12h20v24h-20zM-10-4h20M-10 4h20"/><text x="0" y="39" text-anchor="middle">Server</text></g>
+            <g class="node n-violet" transform="translate(50 305)"><circle r="20"/><path d="M-9-7h18v11H-9zM-13 8h26"/><text x="0" y="34" text-anchor="middle">Laptop</text></g>
+            <g class="node n-violet" transform="translate(155 305)"><circle r="18"/><path d="M-5-10H5v20H-5zM-1 6h2"/><text x="0" y="34" text-anchor="middle">Phone</text></g>
+            <g class="node n-violet" transform="translate(275 305)"><circle r="18"/><path d="M-9-3c5-5 13-5 18 0M-5 2c3-3 7-3 10 0M0 7v.5"/><text x="0" y="34" text-anchor="middle">Wi-Fi</text></g>
+            <g class="node n-violet" transform="translate(375 295)"><circle r="20"/><path d="M-10-6h14V6h-14zM4-2l7-4V6L4 2"/><text x="0" y="36" text-anchor="middle">CCTV</text></g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Experience -->
+    <section class="section" id="experience" aria-labelledby="experienceTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2 id="experienceTitle">My professional journey</h2>
+            <p>From infrastructure intern to network engineer and founder of Oduma Corp. Select a role to expand or collapse it.</p>
+          </div>
+          <svg class="art art-rack" viewBox="0 0 150 150" aria-hidden="true">
+            <rect class="frame" x="25" y="8" width="100" height="134" rx="8"/>
+            <g class="units">
+              <rect x="35" y="19" width="80" height="22" rx="3"/><rect x="35" y="48" width="80" height="22" rx="3"/>
+              <rect x="35" y="77" width="80" height="22" rx="3"/><rect x="35" y="106" width="80" height="22" rx="3"/>
+              <path d="M43 30h28M43 59h28M43 88h28M43 117h28"/>
+            </g>
+            <g class="leds">
+              <circle cx="92" cy="30" r="3"/><circle cx="103" cy="30" r="3"/><circle cx="92" cy="59" r="3"/><circle cx="103" cy="59" r="3"/>
+              <circle cx="92" cy="88" r="3"/><circle cx="103" cy="88" r="3"/><circle cx="92" cy="117" r="3"/><circle cx="103" cy="117" r="3"/>
+            </g>
+          </svg>
+        </div>
+
+        <ol class="rack">
+          <li class="reveal">
+            <details class="card role" open>
+              <summary>
+                <span class="unit live" aria-hidden="true"><i></i>U4</span>
+                <span class="role-title"><span class="role-name">Network Engineer</span><span class="role-org">NetworX · Kuwait City</span></span>
+                <span class="role-date mono">Aug 2025 – Present</span>
+              </summary>
+              <ul>
+                <li>Supervised installation and deployment of network infrastructure and endpoint connectivity for 15+ successful projects</li>
+                <li>Configured, optimised and troubleshot CCTV, switches, routers, wireless access points, IP phones, PBX systems, telecom devices and network servers across 10+ sites</li>
+                <li>Designed Wi-Fi coverage heatmaps that improved signal distribution for homes by 80%</li>
+                <li>Endpoint security (EDR), network availability and threat mitigation for homes and businesses</li>
+                <li>Tier-2 and Tier-3 support for 100+ escalated incidents; monthly MSP service reports for businesses</li>
+                <li>Remote and on-site monitoring and maintenance for 10+ businesses and homes; asset registry of 60+ devices</li>
+              </ul>
+            </details>
+          </li>
+          <li class="reveal">
+            <details class="card role" open>
+              <summary>
+                <span class="unit live" aria-hidden="true"><i></i>U3</span>
+                <span class="role-title"><span class="role-name">Founder</span><span class="role-org">Oduma Corp · Nairobi</span></span>
+                <span class="role-date mono">Dec 2023 – Present</span>
+              </summary>
+              <ul>
+                <li>Built an online platform where innovators showcase innovations and connect with investors</li>
+                <li>Managed the development team; headed 4+ projects and prototypes (<a href="https://www.odumacorp.com/products/" target="_blank" rel="noopener">odumacorp.com/products</a>)</li>
+              </ul>
+            </details>
+          </li>
+          <li class="reveal">
+            <details class="card role">
+              <summary>
+                <span class="unit" aria-hidden="true"><i></i>U2</span>
+                <span class="role-title"><span class="role-name">Cybersecurity &amp; IT Associate</span><span class="role-org">South-End Tech Limited · Nairobi</span></span>
+                <span class="role-date mono">Jan 2023 – May 2024</span>
+              </summary>
+              <ul>
+                <li>Penetration testing for 5+ clients and firewall installs that reduced cyberattacks by 80%</li>
+                <li>Cut infrastructure-based attacks by 60% through proactive monitoring, reporting and training 20+ staff</li>
+                <li>IT support for 50+ users: domain, email, endpoints, VPN and accounts</li>
+                <li>Antivirus (Bitdefender, Kaspersky, FortiGate), backups and system audits</li>
+                <li>Incident response and threat analysis with Wireshark, Nmap, Burp Suite and OSINT; visual reports and dashboards</li>
+                <li>Mentored junior staff, helped recruit 6+ team members, delivered 4+ cybersecurity webinars</li>
+              </ul>
+            </details>
+          </li>
+          <li class="reveal">
+            <details class="card role">
+              <summary>
+                <span class="unit" aria-hidden="true"><i></i>U1</span>
+                <span class="role-title"><span class="role-name">Infrastructure Management Intern</span><span class="role-org">Sanlam PLC · Nairobi</span></span>
+                <span class="role-date mono">Jul 2021 – Sep 2021</span>
+              </summary>
+              <ul>
+                <li>Tier-1 support for 400+ users across 25 branches (Active Directory, 3CX, TeamViewer, AnyDesk, Quick Assist)</li>
+                <li>Maintained routers, switches and firewalls at 97% uptime using SCCM and Windows Server 2012</li>
+                <li>Microsoft 365 and core banking support; BitLocker encryption and backup rollout for 400+ devices</li>
+                <li>IT asset and licence tracking; weekly and monthly reports with Excel and ManageEngine</li>
+              </ul>
+            </details>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 8. Skills -->
+    <section class="section" id="skills" aria-labelledby="skillsTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2 id="skillsTitle">My toolkit</h2>
+            <p>Signal bars: 4 = core day-to-day work, 3 = applied on projects, 2 = supporting toolkit.</p>
+          </div>
+          <svg class="art art-wifi" viewBox="0 0 160 130" aria-hidden="true">
+            <path class="wave w3" d="M15 50c36-36 94-36 130 0"/>
+            <path class="wave w2" d="M37 72c24-24 62-24 86 0"/>
+            <path class="wave w1" d="M59 94c12-12 30-12 42 0"/>
+            <circle class="wave-dot" cx="80" cy="113" r="8"/>
+          </svg>
+        </div>
+
+        <div class="chips" role="group" aria-label="Filter skills by category">
+          <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-filter="networking" aria-pressed="false">Networking</button>
+          <button type="button" class="chip" data-filter="security" aria-pressed="false">Security</button>
+          <button type="button" class="chip" data-filter="support" aria-pressed="false">IT Support</button>
+          <button type="button" class="chip" data-filter="web" aria-pressed="false">Web</button>
+          <button type="button" class="chip" data-filter="data" aria-pressed="false">Data</button>
+          <button type="button" class="chip" data-filter="design" aria-pressed="false">Design</button>
+        </div>
+        <p class="sr-only" id="filterStatus" role="status"></p>
+
+        <div class="card skills-list stagger">
+          <article class="skill" data-category="networking">
+            <header><svg class="icon" aria-hidden="true"><use href="#i-network"/></svg><h3>Networking</h3>
+              <span class="signal" data-level="4" role="img" aria-label="Signal strength 4 of 4: core"><i></i><i></i><i></i><i></i></span></header>
+            <ul class="skill-items"><li>Routers</li><li>Switches</li><li>Access points</li><li>Wi-Fi</li><li>LAN/WAN</li><li>Telephony</li><li>Surveillance systems</li><li>Patch management</li><li>MDM</li><li>Cable termination</li><li>Wi-Fi mapping</li><li>EDR</li><li>Cisco Packet Tracer</li></ul>
+          </article>
+          <article class="skill" data-category="support">
+            <header><svg class="icon" aria-hidden="true"><use href="#i-support"/></svg><h3>IT Support &amp; Infrastructure</h3>
+              <span class="signal" data-level="4" role="img" aria-label="Signal strength 4 of 4: core"><i></i><i></i><i></i><i></i></span></header>
+            <ul class="skill-items"><li>Active Directory</li><li>SCCM</li><li>Windows Server</li><li>Preventive maintenance</li><li>VPNs</li><li>Microsoft 365</li><li>Tier 2 &amp; 3 support</li></ul>
+          </article>
+          <article class="skill" data-category="security">
+            <header><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><h3>Cybersecurity</h3>
+              <span class="signal" data-level="4" role="img" aria-label="Signal strength 4 of 4: core"><i></i><i></i><i></i><i></i></span></header>
+            <ul class="skill-items"><li>BitLocker</li><li>Fortinet</li><li>Kaspersky</li><li>Firewalls</li><li>Wireshark</li><li>Nmap</li><li>Burp Suite</li><li>OSINT tools</li><li>Endpoint protection</li><li>CS-Labs</li></ul>
+          </article>
+          <article class="skill" data-category="web">
+            <header><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg><h3>Web &amp; Programming</h3>
+              <span class="signal" data-level="3" role="img" aria-label="Signal strength 3 of 4: applied"><i></i><i></i><i></i><i></i></span></header>
+            <ul class="skill-items"><li>WordPress</li><li>HTML/CSS</li><li>Render</li><li>GitHub</li><li>cPanel</li><li>PostgreSQL</li></ul>
+          </article>
+          <article class="skill" data-category="data">
+            <header><svg class="icon" aria-hidden="true"><use href="#i-data"/></svg><h3>Data &amp; Visualisation</h3>
+              <span class="signal" data-level="2" role="img" aria-label="Signal strength 2 of 4: supporting"><i></i><i></i><i></i><i></i></span></header>
+            <ul class="skill-items"><li>MS Excel</li><li>Power BI</li><li>Tableau</li></ul>
+          </article>
+          <article class="skill" data-category="design">
+            <header><svg class="icon" aria-hidden="true"><use href="#i-design"/></svg><h3>Design &amp; Productivity</h3>
+              <span class="signal" data-level="2" role="img" aria-label="Signal strength 2 of 4: supporting"><i></i><i></i><i></i><i></i></span></header>
+            <ul class="skill-items"><li>Canva</li><li>Figma</li><li>Blender</li><li>Asana</li><li>MS Office</li></ul>
+          </article>
+          <article class="skill" data-category="soft">
+            <header><svg class="icon" aria-hidden="true"><use href="#i-people"/></svg><h3>Soft skills</h3></header>
+            <ul class="skill-items"><li>Critical thinking</li><li>Communication</li><li>Problem solving</li><li>Leadership</li><li>Innovation</li><li>Organisation</li><li>Teamwork</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Projects -->
+    <section class="section" id="projects" aria-labelledby="projectsTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2 id="projectsTitle">Things I have built</h2>
+            <p>Swipe, use the arrows, or press the left and right arrow keys.</p>
+          </div>
+          <svg class="art art-ussd" viewBox="0 0 130 170" aria-hidden="true">
+            <path class="ussd-wave" d="M102 28c9 7 9 19 0 26M112 18c17 13 17 33 0 46"/>
+            <rect class="frame" x="14" y="8" width="82" height="154" rx="14"/>
+            <path class="speaker" d="M43 19h24"/>
+            <rect class="screen" x="22" y="30" width="66" height="52" rx="6"/>
+            <text x="55" y="53">*384*88041#</text>
+            <text class="ussd-sub" x="55" y="70">dialling…</text>
+            <g class="keys">
+              <circle cx="35" cy="99" r="6"/><circle cx="55" cy="99" r="6"/><circle cx="75" cy="99" r="6"/>
+              <circle cx="35" cy="118" r="6"/><circle cx="55" cy="118" r="6"/><circle cx="75" cy="118" r="6"/>
+              <circle cx="35" cy="137" r="6"/><circle cx="55" cy="137" r="6"/><circle cx="75" cy="137" r="6"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="carousel reveal from-scale" id="carousel" role="region" aria-roledescription="carousel" aria-label="Projects">
+          <div class="track" id="track" tabindex="0" role="group" aria-label="Project slides">
+            <div class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3: RentRoll">
+              <article class="card project tilt">
+                <div class="shot"><p class="window-bar mono" aria-hidden="true"><i></i><i></i><i></i><span>odumacorp.github.io/rentroll</span></p>
+                  <div class="clip">
+                    <video src="assets/projects/rentroll.mp4" poster="assets/projects/rentroll.png" width="1200" height="750" muted loop playsinline preload="none" aria-label="RentRoll 3D building view rotating, with units coloured by rent status: paid, billed, overdue and vacant"></video>
+                    <button type="button" class="clip-btn mono">Play</button>
+                  </div>
+                </div>
+                <div class="project-body">
+                  <h3>RentRoll</h3>
+                  <p>Rent management web app for Kenyan landlords. A colour-coded 3D building view (paid, billed, overdue, vacant), PDF bills from meter readings, SMS and email reminders, M-Pesa payment recording and multiple properties.</p>
+                  <ul class="tags"><li>Web app</li><li>3D building view</li><li>PDF billing</li><li>SMS &amp; email</li><li>M-Pesa records</li></ul>
+                  <a class="btn btn-primary" href="https://odumacorp.github.io/rentroll/" target="_blank" rel="noopener">Live demo<span class="sr-only"> of RentRoll (opens in a new tab)</span></a>
+                </div>
+              </article>
+            </div>
+            <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3: Remote Phonebook">
+              <article class="card project tilt">
+                <div class="shot"><p class="window-bar mono" aria-hidden="true"><i></i><i></i><i></i><span>phone-book.odumacorp.com/demo</span></p><img src="assets/projects/remote-phonebook.jpg" alt="Remote Phonebook advert: a basic keypad phone showing the USSD menu with contacts and emergency numbers. Dial *384*88041#" width="1200" height="750" loading="lazy" decoding="async"></div>
+                <div class="project-body">
+                  <h3>Remote Phonebook</h3>
+                  <p>Keeps contacts and emergency numbers safe off the phone and restores them on any phone, even without internet, via USSD (<span class="mono">*384*88041#</span>), plus app and web. Has an enterprise directory for SACCOs, schools and companies.</p>
+                  <ul class="tags"><li>USSD</li><li>Mobile app</li><li>Web</li><li>Offline restore</li><li>Enterprise directory</li></ul>
+                  <a class="btn btn-primary" href="https://phone-book.odumacorp.com/demo" target="_blank" rel="noopener">Live demo<span class="sr-only"> of Remote Phonebook (opens in a new tab)</span></a>
+                </div>
+              </article>
+            </div>
+            <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3: Oduma Corp Innovation Hub">
+              <article class="card project tilt">
+                <div class="shot"><p class="window-bar mono" aria-hidden="true"><i></i><i></i><i></i><span>odumacorp.com</span></p><img src="assets/projects/oduma-hub.jpg" alt="Oduma Corp home page: Put your project in front of investors, with buttons to create a project or invest" width="1200" height="750" loading="lazy" decoding="async"></div>
+                <div class="project-body">
+                  <h3>Oduma Corp Innovation Hub</h3>
+                  <p>A platform where innovators showcase products and connect with investors.</p>
+                  <ul class="tags"><li>Web platform</li><li>Innovator showcase</li><li>Investor connections</li></ul>
+                  <a class="btn btn-primary" href="https://www.odumacorp.com/products/" target="_blank" rel="noopener">Live demo<span class="sr-only"> of Oduma Corp Innovation Hub (opens in a new tab)</span></a>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" class="icon-btn" id="prevSlide" aria-label="Previous project" aria-controls="track"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+            <div class="dots" id="dots" role="group" aria-label="Choose project"></div>
+            <button type="button" class="icon-btn" id="nextSlide" aria-label="Next project" aria-controls="track"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+            <button type="button" class="text-btn mono" id="autoplayBtn">Pause</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Certifications -->
+    <section class="section" id="certifications" aria-labelledby="certsTitle">
+      <div class="container reveal">
+        <h2 id="certsTitle">Certifications and badges</h2>
+      </div>
+      <div class="marquee" id="marquee">
+        <div class="marquee-track" id="marqueeTrack">
+          <ul class="badges">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-badge"/></svg><span><strong>CompTIA Network+</strong><small>In progress</small></span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-badge"/></svg><span><strong>Cybersecurity Certificate</strong><small>Scratch &amp; Script / ISACA · 2024</small></span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-badge"/></svg><span><strong>Fortinet NSE 1, 2 &amp; 3</strong><small>Network Security Associate · 2023</small></span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-badge"/></svg><span><strong>Kaspersky Security for Office 365</strong><small>2023</small></span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-badge"/></svg><span><strong>Kaspersky Premium Services</strong><small>2023</small></span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-badge"/></svg><span><strong>Kaspersky Customer Service Solution</strong><small>2023</small></span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-badge"/></svg><span><strong>IBM AI &amp; Cybersecurity</strong><small>Badges · 2019</small></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container marquee-controls">
+        <button type="button" class="text-btn mono" id="marqueeBtn">Pause scrolling</button>
+      </div>
+    </section>
+
+    <!-- 11. Education -->
+    <section class="section section-tight" id="education" aria-labelledby="educationTitle">
+      <div class="container">
+        <h2 class="reveal" id="educationTitle">Education</h2>
+        <article class="card education reveal from-scale">
+          <svg class="art art-cap" viewBox="0 0 96 80" aria-hidden="true"><path d="M48 8 4 28l44 20 44-20zM22 38v20c14 12 38 12 52 0V38M92 28v26"/></svg>
+          <div>
+            <h3>BSc Information Technology</h3>
+            <p>Jomo Kenyatta University of Agriculture and Technology (JKUAT)</p>
+            <p class="mono muted">2018 – 2023</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 12. Contact -->
+    <section class="section" id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <div class="reveal">
+          <h2 id="contactTitle">Let’s connect</h2>
+          <p>Hiring, or need a network secured? Reach me on any channel below.</p>
+        </div>
+
+        <div class="contact-grid">
+          <ul class="contact-cards stagger">
+            <li class="card contact-card">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+              <div><h3>Email</h3><a href="mailto:austinoduma9@gmail.com">austinoduma9@gmail.com</a></div>
+              <button type="button" class="text-btn mono" id="copyEmail" data-copy="austinoduma9@gmail.com" aria-label="Copy email address">Copy</button>
+            </li>
+            <li class="card contact-card">
+              <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+              <div><h3>Phone / WhatsApp</h3><a href="tel:+254182759166">+254 182759166</a></div>
+              <a class="text-btn mono" href="https://wa.me/254182759166" target="_blank" rel="noopener" aria-label="Chat on WhatsApp (opens in a new tab)">Chat</a>
+            </li>
+            <li class="card contact-card">
+              <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+              <div><h3>LinkedIn</h3><a href="https://www.linkedin.com/in/austin-oduma" target="_blank" rel="noopener">in/austin-oduma</a></div>
+            </li>
+            <li class="card contact-card">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+              <div><h3>GitHub</h3><a href="https://github.com/austinoduma9" target="_blank" rel="noopener">github.com/austinoduma9</a></div>
+            </li>
+          </ul>
+
+          <!--
+            FORM OPTIONS
+            Default: opens the visitor's email app with the message filled in (mailto, handled in js/main.js).
+            To switch to Formspree (messages delivered without an email app):
+              1. Create a form at https://formspree.io and copy your form ID.
+              2. Replace the opening <form> tag below with:
+                 <form class="card contact-form reveal" id="contactForm" action="https://formspree.io/f/YOUR_ID" method="POST" data-mode="formspree">
+              3. Change the button text to "Send message" and remove the "form-note" paragraph.
+          -->
+          <form class="card contact-form reveal" id="contactForm" action="mailto:austinoduma9@gmail.com" method="post" enctype="text/plain" data-mode="mailto">
+            <p class="console-bar mono" aria-hidden="true"><span>new message</span><span class="up"><i class="led"></i>to: Austin</span></p>
+            <label for="cfName">Your name</label>
+            <input id="cfName" name="name" type="text" autocomplete="name" required>
+            <label for="cfEmail">Your email</label>
+            <input id="cfEmail" name="email" type="email" autocomplete="email" required>
+            <label for="cfMessage">Message</label>
+            <textarea id="cfMessage" name="message" rows="5" required></textarea>
+            <button class="btn btn-primary" type="submit">Open in email app</button>
+            <p class="form-note muted">This opens your email app with the message ready to send.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 13. Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <ul class="socials">
+        <li><a class="icon-btn" href="mailto:austinoduma9@gmail.com" aria-label="Email Austin"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+        <li><a class="icon-btn" href="https://wa.me/254182759166" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a></li>
+        <li><a class="icon-btn" href="https://www.linkedin.com/in/austin-oduma" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+        <li><a class="icon-btn" href="https://github.com/austinoduma9" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+      </ul>
+      <p>© 2026 Austin Oduma <span class="mono eol" aria-hidden="true">// end of line</span></p>
+      <a class="icon-btn" href="#home" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+    </div>
+  </footer>
+
+  <!-- 14. Easter egg terminal -->
+  <button type="button" class="terminal-fab" id="terminalBtn" aria-label="Open mini terminal (shortcut: tilde key)" aria-haspopup="dialog">
+    <svg class="icon" aria-hidden="true"><use href="#i-terminal"/></svg>
+  </button>
+  <dialog class="terminal" id="terminal" aria-labelledby="terminalTitle">
+    <div class="terminal-bar">
+      <h2 id="terminalTitle" class="mono">visitor@austin: ~</h2>
+      <button type="button" class="text-btn mono" id="terminalClose" aria-label="Close terminal">esc ✕</button>
+    </div>
+    <div class="terminal-output mono" id="terminalOutput" role="log" aria-live="polite" tabindex="0"></div>
+    <form class="terminal-form mono" id="terminalForm" autocomplete="off">
+      <label for="terminalInput" aria-hidden="true">$</label>
+      <input id="terminalInput" type="text" aria-label="Terminal command" spellcheck="false" autocapitalize="none" autocorrect="off" placeholder="type help">
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
